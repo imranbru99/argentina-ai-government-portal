@@ -1,0 +1,1001 @@
+{
+  "name": "Argentina",
+  "slug": "argentina",
+  "iso2": "AR",
+  "accent": "#74ACDF",
+  "capital": "Buenos Aires",
+  "officialName": "Argentine Republic",
+  "tagline": "Buenos Aires files under Milei: DNI, ARCA, ANSES inside Human Capital, and the chainsaw ministry",
+  "population": "~46 million (2025 estimate)",
+  "departmentsOnline": 10,
+  "languages": [
+    "Spanish"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "Human Capital is the real home of schools, labour, and ANSES, not a separate education ministry",
+    "ARCA is named as the tax agency that replaced AFIP",
+    "The infrastructure ministry is left closed, matching the February 2024 dissolution"
+  ],
+  "priorityServices": [
+    "ministry-of-health",
+    "ministry-of-human-capital",
+    "ministry-of-economy",
+    "ministry-of-deregulation-and-state-transformation",
+    "chief-of-the-cabinet-of-ministers",
+    "ministry-of-the-interior"
+  ],
+  "nationalFocus": "Milei's reduced cabinet: DNI, ARCA, ANSES via Human Capital, and the deregulation ministry.",
+  "geo": {
+    "levels": [
+      "Province",
+      "Department",
+      "Locality"
+    ],
+    "regions": [
+      {
+        "name": "Buenos Aires",
+        "districts": [
+          {
+            "name": "La Plata",
+            "areas": [
+              "La Plata",
+              "La Matanza"
+            ]
+          },
+          {
+            "name": "La Matanza",
+            "areas": [
+              "La Matanza",
+              "La Plata"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ciudad Autónoma de Buenos Aires",
+        "districts": [
+          {
+            "name": "Comuna 1",
+            "areas": [
+              "Comuna 1",
+              "Comuna 13"
+            ]
+          },
+          {
+            "name": "Comuna 13",
+            "areas": [
+              "Comuna 13",
+              "Comuna 1"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Catamarca",
+        "districts": [
+          {
+            "name": "Capital",
+            "areas": [
+              "Capital",
+              "Belén"
+            ]
+          },
+          {
+            "name": "Belén",
+            "areas": [
+              "Belén",
+              "Capital"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Chaco",
+        "districts": [
+          {
+            "name": "San Fernando",
+            "areas": [
+              "San Fernando",
+              "Comandante Fernández"
+            ]
+          },
+          {
+            "name": "Comandante Fernández",
+            "areas": [
+              "Comandante Fernández",
+              "San Fernando"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Chubut",
+        "districts": [
+          {
+            "name": "Rawson",
+            "areas": [
+              "Rawson",
+              "Escalante"
+            ]
+          },
+          {
+            "name": "Escalante",
+            "areas": [
+              "Escalante",
+              "Rawson"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Córdoba",
+        "districts": [
+          {
+            "name": "Capital",
+            "areas": [
+              "Capital",
+              "Río Cuarto"
+            ]
+          },
+          {
+            "name": "Río Cuarto",
+            "areas": [
+              "Río Cuarto",
+              "Capital"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Corrientes",
+        "districts": [
+          {
+            "name": "Capital",
+            "areas": [
+              "Capital",
+              "Goya"
+            ]
+          },
+          {
+            "name": "Goya",
+            "areas": [
+              "Goya",
+              "Capital"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Entre Ríos",
+        "districts": [
+          {
+            "name": "Paraná",
+            "areas": [
+              "Paraná",
+              "Concordia"
+            ]
+          },
+          {
+            "name": "Concordia",
+            "areas": [
+              "Concordia",
+              "Paraná"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Formosa",
+        "districts": [
+          {
+            "name": "Formosa",
+            "areas": [
+              "Formosa",
+              "Pilcomayo"
+            ]
+          },
+          {
+            "name": "Pilcomayo",
+            "areas": [
+              "Pilcomayo",
+              "Formosa"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Jujuy",
+        "districts": [
+          {
+            "name": "Doctor Manuel Belgrano",
+            "areas": [
+              "Doctor Manuel Belgrano",
+              "Humahuaca"
+            ]
+          },
+          {
+            "name": "Humahuaca",
+            "areas": [
+              "Humahuaca",
+              "Doctor Manuel Belgrano"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "La Pampa",
+        "districts": [
+          {
+            "name": "Capital",
+            "areas": [
+              "Capital",
+              "Maracó"
+            ]
+          },
+          {
+            "name": "Maracó",
+            "areas": [
+              "Maracó",
+              "Capital"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "La Rioja",
+        "districts": [
+          {
+            "name": "Capital",
+            "areas": [
+              "Capital",
+              "Chilecito"
+            ]
+          },
+          {
+            "name": "Chilecito",
+            "areas": [
+              "Chilecito",
+              "Capital"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mendoza",
+        "districts": [
+          {
+            "name": "Capital",
+            "areas": [
+              "Capital",
+              "San Rafael"
+            ]
+          },
+          {
+            "name": "San Rafael",
+            "areas": [
+              "San Rafael",
+              "Capital"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Misiones",
+        "districts": [
+          {
+            "name": "Capital",
+            "areas": [
+              "Capital",
+              "Iguazú"
+            ]
+          },
+          {
+            "name": "Iguazú",
+            "areas": [
+              "Iguazú",
+              "Capital"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Neuquén",
+        "districts": [
+          {
+            "name": "Confluencia",
+            "areas": [
+              "Confluencia",
+              "Zapala"
+            ]
+          },
+          {
+            "name": "Zapala",
+            "areas": [
+              "Zapala",
+              "Confluencia"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Río Negro",
+        "districts": [
+          {
+            "name": "Adolfo Alsina",
+            "areas": [
+              "Adolfo Alsina",
+              "Bariloche"
+            ]
+          },
+          {
+            "name": "Bariloche",
+            "areas": [
+              "Bariloche",
+              "Adolfo Alsina"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Salta",
+        "districts": [
+          {
+            "name": "Capital",
+            "areas": [
+              "Capital",
+              "Orán"
+            ]
+          },
+          {
+            "name": "Orán",
+            "areas": [
+              "Orán",
+              "Capital"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "San Juan",
+        "districts": [
+          {
+            "name": "Capital",
+            "areas": [
+              "Capital",
+              "Caucete"
+            ]
+          },
+          {
+            "name": "Caucete",
+            "areas": [
+              "Caucete",
+              "Capital"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "San Luis",
+        "districts": [
+          {
+            "name": "Juan Martín de Pueyrredón",
+            "areas": [
+              "Juan Martín de Pueyrredón",
+              "General Pedernera"
+            ]
+          },
+          {
+            "name": "General Pedernera",
+            "areas": [
+              "General Pedernera",
+              "Juan Martín de Pueyrredón"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Santa Cruz",
+        "districts": [
+          {
+            "name": "Güer Aike",
+            "areas": [
+              "Güer Aike",
+              "Lago Argentino"
+            ]
+          },
+          {
+            "name": "Lago Argentino",
+            "areas": [
+              "Lago Argentino",
+              "Güer Aike"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Santa Fe",
+        "districts": [
+          {
+            "name": "La Capital",
+            "areas": [
+              "La Capital",
+              "Rosario"
+            ]
+          },
+          {
+            "name": "Rosario",
+            "areas": [
+              "Rosario",
+              "La Capital"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Santiago del Estero",
+        "districts": [
+          {
+            "name": "Capital",
+            "areas": [
+              "Capital",
+              "Banda"
+            ]
+          },
+          {
+            "name": "Banda",
+            "areas": [
+              "Banda",
+              "Capital"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tierra del Fuego",
+        "districts": [
+          {
+            "name": "Ushuaia",
+            "areas": [
+              "Ushuaia",
+              "Río Grande"
+            ]
+          },
+          {
+            "name": "Río Grande",
+            "areas": [
+              "Río Grande",
+              "Ushuaia"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tucumán",
+        "districts": [
+          {
+            "name": "Capital",
+            "areas": [
+              "Capital",
+              "Tafí Viejo"
+            ]
+          },
+          {
+            "name": "Tafí Viejo",
+            "areas": [
+              "Tafí Viejo",
+              "Capital"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Federal presidential republic. The president is head of state and government, with a chief of the cabinet of ministers and a reduced set of ministries.",
+  "executive": "Verified 2 December 2026 from the current-ministries table of the Milei presidency: President Javier Milei; Cabinet Chief Manuel Adorni (since 4 November 2025); Economy Luis Caputo; Human Capital Sandra Pettovello; Health Mario Lugones; Security Alejandra Monteoliva (since 2 December 2025); Defence Carlos Presti (since 10 December 2025); Foreign Affairs Pablo Quirno; Interior Diego Santilli; Justice Mariano Cúneo Libarona; Deregulation Federico Sturzenegger. The infrastructure ministry was dissolved in February 2024.",
+  "repoDescription": "Argentina portal for Javier Milei's reduced cabinet: DNI, ARCA tax, ANSES inside Human Capital, and Sturzenegger's deregulation ministry. By Imran Ahmed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Presidency_of_Javier_Milei",
+    "https://en.wikipedia.org/wiki/List_of_current_heads_of_state_and_government"
+  ],
+  "ministries": [
+    {
+      "slug": "ministry-of-health",
+      "name": "Ministry of Health",
+      "description": "The Ministry of Health remains a ministry under Mario Lugones. PAMI for pensioners and the public hospitals are the counters, separate from Human Capital.",
+      "icon": "HeartPulse",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "Public hospital referral",
+          "description": "Public hospital referral is filed with Ministry of Health. The Ministry of Health remains a ministry under Mario Lugones. PAMI for pensioners and the public hospitals are the counters, separate from Human Capital."
+        },
+        {
+          "name": "PAMI credential query",
+          "description": "PAMI credential query is filed with Ministry of Health. The Ministry of Health remains a ministry under Mario Lugones. PAMI for pensioners and the public hospitals are the counters, separate from Human Capital."
+        },
+        {
+          "name": "Vaccination certificate",
+          "description": "Vaccination certificate is filed with Ministry of Health. The Ministry of Health remains a ministry under Mario Lugones. PAMI for pensioners and the public hospitals are the counters, separate from Human Capital."
+        }
+      ],
+      "commonIssues": [
+        "The DNI spelling does not match the Public hospital referral file, so Ministry of Health sends the applicant back.",
+        "PAMI credential query slots in Buenos Aires fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Vaccination certificate was issued without the stamp Ministry of Health requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original DNI. Ministry of Health will not open a Public hospital referral file from a phone photo alone.",
+        "Keep the stamped receipt for PAMI credential query with the DNI until Ministry of Health marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Public hospital referral",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Public hospital referral",
+              "body": "The Ministry of Health remains a ministry under Mario Lugones. PAMI for pensioners and the public hospitals are the counters, separate from Human Capital. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the DNI to the form",
+              "body": "The name and number on the DNI must match the Public hospital referral form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Public hospital referral receipt before you leave Buenos Aires. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "ministry-of-human-capital",
+      "name": "Ministry of Human Capital",
+      "description": "Sandra Pettovello's Ministry of Human Capital absorbed education, labour, and social development. School papers, university coordination, and ANSES questions are opened here.",
+      "icon": "GraduationCap",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "ANSES procedure number",
+          "description": "ANSES procedure number is filed with Ministry of Human Capital. Sandra Pettovello's Ministry of Human Capital absorbed education, labour, and social development. School papers, university coordination, and ANSES questions are opened here."
+        },
+        {
+          "name": "School enrolment coordination",
+          "description": "School enrolment coordination is filed with Ministry of Human Capital. Sandra Pettovello's Ministry of Human Capital absorbed education, labour, and social development. School papers, university coordination, and ANSES questions are opened here."
+        },
+        {
+          "name": "University recognition file",
+          "description": "University recognition file is filed with Ministry of Human Capital. Sandra Pettovello's Ministry of Human Capital absorbed education, labour, and social development. School papers, university coordination, and ANSES questions are opened here."
+        }
+      ],
+      "commonIssues": [
+        "The DNI spelling does not match the ANSES procedure number file, so Ministry of Human Capital sends the applicant back.",
+        "School enrolment coordination slots in Buenos Aires fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for University recognition file was issued without the stamp Ministry of Human Capital requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original DNI. Ministry of Human Capital will not open a ANSES procedure number file from a phone photo alone.",
+        "Keep the stamped receipt for School enrolment coordination with the DNI until Ministry of Human Capital marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File ANSES procedure number",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for ANSES procedure number",
+              "body": "Sandra Pettovello's Ministry of Human Capital absorbed education, labour, and social development. School papers, university coordination, and ANSES questions are opened here. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the DNI to the form",
+              "body": "The name and number on the DNI must match the ANSES procedure number form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the ANSES procedure number receipt before you leave Buenos Aires. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "ministry-of-economy",
+      "name": "Ministry of Economy",
+      "description": "Luis Caputo's economy ministry oversees ARCA, the tax and customs agency that replaced AFIP. There is no separate infrastructure ministry.",
+      "icon": "Banknote",
+      "accent": "#B45309",
+      "services": [
+        {
+          "name": "ARCA tax ID",
+          "description": "ARCA tax ID is filed with Ministry of Economy. Luis Caputo's economy ministry oversees ARCA, the tax and customs agency that replaced AFIP. There is no separate infrastructure ministry."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Customs declaration is filed with Ministry of Economy. Luis Caputo's economy ministry oversees ARCA, the tax and customs agency that replaced AFIP. There is no separate infrastructure ministry."
+        },
+        {
+          "name": "Tax payment plan",
+          "description": "Tax payment plan is filed with Ministry of Economy. Luis Caputo's economy ministry oversees ARCA, the tax and customs agency that replaced AFIP. There is no separate infrastructure ministry."
+        }
+      ],
+      "commonIssues": [
+        "The DNI spelling does not match the ARCA tax ID file, so Ministry of Economy sends the applicant back.",
+        "Customs declaration slots in Buenos Aires fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Tax payment plan was issued without the stamp Ministry of Economy requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original DNI. Ministry of Economy will not open a ARCA tax ID file from a phone photo alone.",
+        "Keep the stamped receipt for Customs declaration with the DNI until Ministry of Economy marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File ARCA tax ID",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for ARCA tax ID",
+              "body": "Luis Caputo's economy ministry oversees ARCA, the tax and customs agency that replaced AFIP. There is no separate infrastructure ministry. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the DNI to the form",
+              "body": "The name and number on the DNI must match the ARCA tax ID form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the ARCA tax ID receipt before you leave Buenos Aires. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-deregulation-and-state-transformation",
+      "name": "Ministry of Deregulation and State Transformation",
+      "description": "Federico Sturzenegger leads the ministry created in July 2024 to repeal rules and close offices. It is a real portfolio, not a regulator with a service window in every town.",
+      "icon": "Scale",
+      "accent": "#44403C",
+      "services": [
+        {
+          "name": "Deregulation decree query",
+          "description": "Deregulation decree query is filed with Ministry of Deregulation and State Transformation. Federico Sturzenegger leads the ministry created in July 2024 to repeal rules and close offices. It is a real portfolio, not a regulator with a service window in every town."
+        },
+        {
+          "name": "Closed-office referral",
+          "description": "Closed-office referral is filed with Ministry of Deregulation and State Transformation. Federico Sturzenegger leads the ministry created in July 2024 to repeal rules and close offices. It is a real portfolio, not a regulator with a service window in every town."
+        },
+        {
+          "name": "Rule-repeal notice",
+          "description": "Rule-repeal notice is filed with Ministry of Deregulation and State Transformation. Federico Sturzenegger leads the ministry created in July 2024 to repeal rules and close offices. It is a real portfolio, not a regulator with a service window in every town."
+        }
+      ],
+      "commonIssues": [
+        "The DNI spelling does not match the Deregulation decree query file, so Ministry of Deregulation and State Transformation sends the applicant back.",
+        "Closed-office referral slots in Buenos Aires fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Rule-repeal notice was issued without the stamp Ministry of Deregulation and State Transformation requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original DNI. Ministry of Deregulation and State Transformation will not open a Deregulation decree query file from a phone photo alone.",
+        "Keep the stamped receipt for Closed-office referral with the DNI until Ministry of Deregulation and State Transformation marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Deregulation decree query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Deregulation decree query",
+              "body": "Federico Sturzenegger leads the ministry created in July 2024 to repeal rules and close offices. It is a real portfolio, not a regulator with a service window in every town. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the DNI to the form",
+              "body": "The name and number on the DNI must match the Deregulation decree query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Deregulation decree query receipt before you leave Buenos Aires. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "chief-of-the-cabinet-of-ministers",
+      "name": "Chief of the Cabinet of Ministers",
+      "description": "Manuel Adorni has been cabinet chief since 4 November 2025, after Guillermo Francos. The jefatura coordinates the other ministries.",
+      "icon": "Landmark",
+      "accent": "#1E3A8A",
+      "services": [
+        {
+          "name": "Cabinet chief audience request",
+          "description": "Cabinet chief audience request is filed with Chief of the Cabinet of Ministers. Manuel Adorni has been cabinet chief since 4 November 2025, after Guillermo Francos. The jefatura coordinates the other ministries."
+        },
+        {
+          "name": "Inter-ministry file trace",
+          "description": "Inter-ministry file trace is filed with Chief of the Cabinet of Ministers. Manuel Adorni has been cabinet chief since 4 November 2025, after Guillermo Francos. The jefatura coordinates the other ministries."
+        },
+        {
+          "name": "Decree publication query",
+          "description": "Decree publication query is filed with Chief of the Cabinet of Ministers. Manuel Adorni has been cabinet chief since 4 November 2025, after Guillermo Francos. The jefatura coordinates the other ministries."
+        }
+      ],
+      "commonIssues": [
+        "The DNI spelling does not match the Cabinet chief audience request file, so Chief of the Cabinet of Ministers sends the applicant back.",
+        "Inter-ministry file trace slots in Buenos Aires fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Decree publication query was issued without the stamp Chief of the Cabinet of Ministers requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original DNI. Chief of the Cabinet of Ministers will not open a Cabinet chief audience request file from a phone photo alone.",
+        "Keep the stamped receipt for Inter-ministry file trace with the DNI until Chief of the Cabinet of Ministers marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Cabinet chief audience request",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Cabinet chief audience request",
+              "body": "Manuel Adorni has been cabinet chief since 4 November 2025, after Guillermo Francos. The jefatura coordinates the other ministries. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the DNI to the form",
+              "body": "The name and number on the DNI must match the Cabinet chief audience request form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Cabinet chief audience request receipt before you leave Buenos Aires. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-the-interior",
+      "name": "Ministry of the Interior",
+      "description": "Diego Santilli has been interior minister since 10 November 2025. The DNI and electoral roll sit with the interior and the RENAPER registry.",
+      "icon": "Building2",
+      "accent": "#7F1D1D",
+      "services": [
+        {
+          "name": "DNI renewal",
+          "description": "DNI renewal is filed with Ministry of the Interior. Diego Santilli has been interior minister since 10 November 2025. The DNI and electoral roll sit with the interior and the RENAPER registry."
+        },
+        {
+          "name": "Electoral roll extract",
+          "description": "Electoral roll extract is filed with Ministry of the Interior. Diego Santilli has been interior minister since 10 November 2025. The DNI and electoral roll sit with the interior and the RENAPER registry."
+        },
+        {
+          "name": "Provincial coordination note",
+          "description": "Provincial coordination note is filed with Ministry of the Interior. Diego Santilli has been interior minister since 10 November 2025. The DNI and electoral roll sit with the interior and the RENAPER registry."
+        }
+      ],
+      "commonIssues": [
+        "The DNI spelling does not match the DNI renewal file, so Ministry of the Interior sends the applicant back.",
+        "Electoral roll extract slots in Buenos Aires fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Provincial coordination note was issued without the stamp Ministry of the Interior requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original DNI. Ministry of the Interior will not open a DNI renewal file from a phone photo alone.",
+        "Keep the stamped receipt for Electoral roll extract with the DNI until Ministry of the Interior marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File DNI renewal",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for DNI renewal",
+              "body": "Diego Santilli has been interior minister since 10 November 2025. The DNI and electoral roll sit with the interior and the RENAPER registry. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the DNI to the form",
+              "body": "The name and number on the DNI must match the DNI renewal form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the DNI renewal receipt before you leave Buenos Aires. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-foreign-affairs-international-trade-and-worship",
+      "name": "Ministry of Foreign Affairs, International Trade and Worship",
+      "description": "Pablo Quirno has been foreign minister since 28 October 2025. Passports and consular acts are filed here.",
+      "icon": "Globe",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "Argentine passport",
+          "description": "Argentine passport is filed with Ministry of Foreign Affairs, International Trade and Worship. Pablo Quirno has been foreign minister since 28 October 2025. Passports and consular acts are filed here."
+        },
+        {
+          "name": "Consular registration",
+          "description": "Consular registration is filed with Ministry of Foreign Affairs, International Trade and Worship. Pablo Quirno has been foreign minister since 28 October 2025. Passports and consular acts are filed here."
+        },
+        {
+          "name": "Apostille guidance",
+          "description": "Apostille guidance is filed with Ministry of Foreign Affairs, International Trade and Worship. Pablo Quirno has been foreign minister since 28 October 2025. Passports and consular acts are filed here."
+        }
+      ],
+      "commonIssues": [
+        "The DNI spelling does not match the Argentine passport file, so Ministry of Foreign Affairs, International Trade and Worship sends the applicant back.",
+        "Consular registration slots in Buenos Aires fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Apostille guidance was issued without the stamp Ministry of Foreign Affairs, International Trade and Worship requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original DNI. Ministry of Foreign Affairs, International Trade and Worship will not open a Argentine passport file from a phone photo alone.",
+        "Keep the stamped receipt for Consular registration with the DNI until Ministry of Foreign Affairs, International Trade and Worship marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Argentine passport",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Argentine passport",
+              "body": "Pablo Quirno has been foreign minister since 28 October 2025. Passports and consular acts are filed here. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the DNI to the form",
+              "body": "The name and number on the DNI must match the Argentine passport form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Argentine passport receipt before you leave Buenos Aires. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-justice",
+      "name": "Ministry of Justice",
+      "description": "Mariano Cúneo Libarona remains justice minister. Criminal-record certificates and REPSAL-style labour registries that moved are not this desk; criminal records are.",
+      "icon": "Gavel",
+      "accent": "#334155",
+      "services": [
+        {
+          "name": "Certificado de antecedentes",
+          "description": "Certificado de antecedentes is filed with Ministry of Justice. Mariano Cúneo Libarona remains justice minister. Criminal-record certificates and REPSAL-style labour registries that moved are not this desk; criminal records are."
+        },
+        {
+          "name": "Legalisation of a document",
+          "description": "Legalisation of a document is filed with Ministry of Justice. Mariano Cúneo Libarona remains justice minister. Criminal-record certificates and REPSAL-style labour registries that moved are not this desk; criminal records are."
+        },
+        {
+          "name": "Registry extract",
+          "description": "Registry extract is filed with Ministry of Justice. Mariano Cúneo Libarona remains justice minister. Criminal-record certificates and REPSAL-style labour registries that moved are not this desk; criminal records are."
+        }
+      ],
+      "commonIssues": [
+        "The DNI spelling does not match the Certificado de antecedentes file, so Ministry of Justice sends the applicant back.",
+        "Legalisation of a document slots in Buenos Aires fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Registry extract was issued without the stamp Ministry of Justice requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original DNI. Ministry of Justice will not open a Certificado de antecedentes file from a phone photo alone.",
+        "Keep the stamped receipt for Legalisation of a document with the DNI until Ministry of Justice marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Certificado de antecedentes",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Certificado de antecedentes",
+              "body": "Mariano Cúneo Libarona remains justice minister. Criminal-record certificates and REPSAL-style labour registries that moved are not this desk; criminal records are. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the DNI to the form",
+              "body": "The name and number on the DNI must match the Certificado de antecedentes form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Certificado de antecedentes receipt before you leave Buenos Aires. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-security",
+      "name": "Ministry of Security",
+      "description": "Alejandra Monteoliva took security on 2 December 2025, after Patricia Bullrich. Federal police certificates are requested here.",
+      "icon": "Shield",
+      "accent": "#991B1B",
+      "services": [
+        {
+          "name": "Federal police certificate",
+          "description": "Federal police certificate is filed with Ministry of Security. Alejandra Monteoliva took security on 2 December 2025, after Patricia Bullrich. Federal police certificates are requested here."
+        },
+        {
+          "name": "Security incident report",
+          "description": "Security incident report is filed with Ministry of Security. Alejandra Monteoliva took security on 2 December 2025, after Patricia Bullrich. Federal police certificates are requested here."
+        },
+        {
+          "name": "Airport security pass query",
+          "description": "Airport security pass query is filed with Ministry of Security. Alejandra Monteoliva took security on 2 December 2025, after Patricia Bullrich. Federal police certificates are requested here."
+        }
+      ],
+      "commonIssues": [
+        "The DNI spelling does not match the Federal police certificate file, so Ministry of Security sends the applicant back.",
+        "Security incident report slots in Buenos Aires fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Airport security pass query was issued without the stamp Ministry of Security requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original DNI. Ministry of Security will not open a Federal police certificate file from a phone photo alone.",
+        "Keep the stamped receipt for Security incident report with the DNI until Ministry of Security marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Federal police certificate",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Federal police certificate",
+              "body": "Alejandra Monteoliva took security on 2 December 2025, after Patricia Bullrich. Federal police certificates are requested here. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the DNI to the form",
+              "body": "The name and number on the DNI must match the Federal police certificate form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Federal police certificate receipt before you leave Buenos Aires. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-defence",
+      "name": "Ministry of Defence",
+      "description": "Carlos Presti became defence minister on 10 December 2025, after Luis Petri. Civilian requests are service and clearance papers.",
+      "icon": "Shield",
+      "accent": "#44403C",
+      "services": [
+        {
+          "name": "Military service certificate",
+          "description": "Military service certificate is filed with Ministry of Defence. Carlos Presti became defence minister on 10 December 2025, after Luis Petri. Civilian requests are service and clearance papers."
+        },
+        {
+          "name": "Defence clearance",
+          "description": "Defence clearance is filed with Ministry of Defence. Carlos Presti became defence minister on 10 December 2025, after Luis Petri. Civilian requests are service and clearance papers."
+        },
+        {
+          "name": "Veterans' note",
+          "description": "Veterans' note is filed with Ministry of Defence. Carlos Presti became defence minister on 10 December 2025, after Luis Petri. Civilian requests are service and clearance papers."
+        }
+      ],
+      "commonIssues": [
+        "The DNI spelling does not match the Military service certificate file, so Ministry of Defence sends the applicant back.",
+        "Defence clearance slots in Buenos Aires fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Veterans' note was issued without the stamp Ministry of Defence requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original DNI. Ministry of Defence will not open a Military service certificate file from a phone photo alone.",
+        "Keep the stamped receipt for Defence clearance with the DNI until Ministry of Defence marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Military service certificate",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Military service certificate",
+              "body": "Carlos Presti became defence minister on 10 December 2025, after Luis Petri. Civilian requests are service and clearance papers. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the DNI to the form",
+              "body": "The name and number on the DNI must match the Military service certificate form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Military service certificate receipt before you leave Buenos Aires. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
